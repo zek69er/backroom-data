@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "published_at": "2026-11-12T17:43:10+02:00",
-  "prices_until": "2026-11-19T17:43:10+02:00",
+  "published_at": "2026-11-22T14:25:26+02:00",
+  "prices_until": "2026-11-28T23:59:59+02:00",
   "builds": [
     {
       "tier": 1,
@@ -97,7 +97,7 @@
         },
         {
           "type": "gpu",
-          "name": "MSI RTX 5080 Gaming Trio"
+          "name": "MSI RTX 5080 Inspire 3X"
         },
         {
           "type": "storage",
