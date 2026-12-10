@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "published_at": "2026-11-28T09:28:54+02:00",
-  "prices_until": "2026-12-04T23:59:59+02:00",
+  "published_at": "2026-12-10T23:59:37+02:00",
+  "prices_until": "2026-12-16T23:59:59+02:00",
   "builds": [
     {
       "tier": 1,
-      "price_cents": 144900,
+      "price_cents": 147900,
       "parts": [
         {
           "type": "cpu",
@@ -43,7 +43,7 @@
     },
     {
       "tier": 2,
-      "price_cents": 229900,
+      "price_cents": 237900,
       "parts": [
         {
           "type": "cpu",
